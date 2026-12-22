@@ -1,0 +1,158 @@
+
+{
+  "services": [
+    {
+  "id": "hrsa",
+  "name": "HRSA Find a Health Center",
+  "organization": "Health Resources and Services Administration",
+  "category": "Affordable Healthcare",
+  "description": "Find community health centers that provide primary healthcare services, including options for people without health insurance.",
+  "url": "https://findahealthcenter.hrsa.gov/",
+  "keywords": [
+    "uninsured",
+    "low income",
+    "affordable",
+    "clinic",
+    "primary care",
+    "medical",
+    "dental",
+    "health center",
+    "sliding fee",
+    "sliding scale",
+    "discount",
+    "pricing",
+    "cost"
+  ],
+  "verifiedPolicies": [
+    {
+      "id": "hrsa-sliding-fee-policy",
+      "title": "Sliding Fee Discount Program",
+      "status": "verified",
+      "scope": "Health centers subject to HRSA Health Center Program requirements",
+      "facts": [
+        "Applicable health center services must have a sliding fee discount program.",
+        "Discount eligibility is assessed using patient income and family size.",
+        "Patients must not be denied services because of inability to pay."
+      ],
+      "limitations": [
+        "Exact visit prices are not provided by this directory.",
+        "Individual discount eligibility has not been determined.",
+        "Clinic-specific charges and payment arrangements must be confirmed directly with the health center."
+      ],
+      "sourceOrganization": "Health Resources and Services Administration",
+      "sourceTitle": "Health Center Program Compliance Manual - Chapter 9",
+      "sourceUrl": "https://bphc.hrsa.gov/compliance/compliance-manual/chapter9",
+      "verifiedOn": "2026-12-19"
+    }
+  ]
+},
+    {
+      "id": "medicaid",
+      "name": "Medicaid",
+      "organization": "Centers for Medicare & Medicaid Services",
+      "category": "Health Coverage",
+      "description": "Explore public health coverage programs for eligible individuals and families. Eligibility requirements vary by state.",
+      "url": "https://www.medicaid.gov/",
+      "keywords": [
+        "insurance",
+        "low income",
+        "coverage",
+        "families",
+        "eligibility"
+      ]
+    },
+    {
+      "id": "healthcare-gov",
+      "name": "Health Insurance Marketplace",
+      "organization": "U.S. Department of Health and Human Services",
+      "category": "Health Coverage",
+      "description": "Explore health insurance plans, enrollment information and potential financial assistance.",
+      "url": "https://www.healthcare.gov/",
+      "keywords": [
+        "insurance",
+        "marketplace",
+        "coverage",
+        "uninsured",
+        "financial assistance"
+      ]
+    },
+    {
+      "id": "samhsa",
+      "name": "FindTreatment.gov",
+      "organization": "Substance Abuse and Mental Health Services Administration",
+      "category": "Mental Health Support",
+      "description": "Find mental health and substance use treatment resources through a national public directory.",
+      "url": "https://findtreatment.gov/",
+      "keywords": [
+        "mental health",
+        "anxiety",
+        "depression",
+        "counseling",
+        "therapy",
+        "substance use"
+      ]
+    },
+    {
+      "id": "988",
+      "name": "988 Suicide & Crisis Lifeline",
+      "organization": "988 Lifeline",
+      "category": "Mental Health Support",
+      "description": "Access crisis support for emotional distress, suicidal thoughts and mental health concerns in the United States.",
+      "url": "https://988lifeline.org/",
+      "keywords": [
+        "crisis",
+        "emotional support",
+        "mental health",
+        "suicide",
+        "distress"
+      ]
+    },
+    {
+      "id": "snap",
+      "name": "Supplemental Nutrition Assistance Program",
+      "organization": "U.S. Department of Agriculture",
+      "category": "Nutrition Assistance",
+      "description": "Learn about food assistance benefits for eligible individuals and households.",
+      "url": "https://www.fns.usda.gov/snap",
+      "keywords": [
+        "food",
+        "nutrition",
+        "groceries",
+        "low income",
+        "food assistance"
+      ]
+    },
+    {
+      "id": "wic",
+      "name": "WIC Nutrition Program",
+      "organization": "U.S. Department of Agriculture",
+      "category": "Nutrition Assistance",
+      "description": "Explore nutrition assistance, education and healthcare referrals for eligible women, infants and young children.",
+      "url": "https://www.fns.usda.gov/wic",
+      "keywords": [
+        "nutrition",
+        "pregnancy",
+        "children",
+        "infants",
+        "food",
+        "family"
+      ]
+    },
+    {
+      "id": "211",
+      "name": "211 Community Services",
+      "organization": "211 Network",
+      "category": "Community Assistance",
+      "description": "Connect with local community resources related to housing, food, healthcare and other essential needs.",
+      "url": "https://www.211.org/",
+      "keywords": [
+        "housing",
+        "food",
+        "community",
+        "financial assistance",
+        "healthcare",
+        "local support"
+      ]
+    }
+  ]
+}

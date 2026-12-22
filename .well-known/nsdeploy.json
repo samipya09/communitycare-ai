@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "communitycare",
+      "front_man": "communitycare_coordinator",
+      "aliases": [
+        "communitycare",
+        "communitycare_coordinator"
+      ],
+      "url": "communitycare"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

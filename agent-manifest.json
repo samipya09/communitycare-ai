@@ -1,0 +1,102 @@
+
+{
+    "brand": "CommunityCare AI Assistant",
+
+    "networks": [
+        {
+            "name": "communitycare",
+            "front_man": "communitycare_coordinator",
+            "hocon": "./communitycare.network.json",
+
+            "description": "A multi-agent assistant for discovering affordable healthcare, public assistance programs and community support services.",
+
+            "tags": [
+                "agentified-website",
+                "community-services",
+                "affordable-healthcare",
+                "public-assistance",
+                "resource-discovery",
+                "multi-agent"
+            ],
+
+            "sample_queries": [
+                "What community services are available?",
+                "Where can I find healthcare without insurance?",
+                "Where can I find mental health support?",
+                "What food assistance programs are available?",
+                "Do I qualify for Medicaid?",
+                "Can you submit a health insurance application for me?"
+            ]
+        }
+    ],
+
+    "llm_router": {
+        "base_url": "https://api.otari.ai/api/v1",
+        "mock": false,
+        "byok_router": "https://api.otari.ai/api/v1"
+    },
+
+    "allowed_peers": [],
+
+    "peer_policy": {
+        "mode": "closed",
+        "deny_origins": [],
+        "note": "Local agents and public read-only website actions only."
+    },
+
+    "agent_mcp": {
+        "protocol": "nsdeploy-agent-mcp/v1",
+        "network": "communitycare",
+        "front_man": "communitycare_coordinator",
+        "available": false,
+        "reason": "This is a static bundle; a public MCP facade requires an application host."
+    },
+
+    "theme": {
+        "primary": "#2563eb"
+    },
+
+    "linking": {
+        "protocol": "nsdeploy-link/v1",
+
+        "exports": [
+            {
+                "network": "communitycare",
+                "front_man": "communitycare_coordinator",
+                "aliases": [
+                    "communitycare",
+                    "communitycare_coordinator"
+                ],
+                "url": "communitycare"
+            }
+        ],
+
+        "imports": [],
+
+        "link_updates": {
+            "mode": "browser-local"
+        }
+    },
+
+    "deployment": {
+        "mode": "static",
+        "self_contained_runtime": true,
+        "browser_mock": false,
+        "direct_byok": true,
+        "direct_mcp_requires_cors": true,
+        "public_mcp_facade": false
+    },
+
+    "actions": {
+        "version": 1,
+        "module": "./site-actions.js",
+        "bridge": "./bridge/action-bridge.html",
+
+        "agentTools": [
+            "get_community_services",
+            "search_community_services",
+            "get_service_by_id",
+            "get_service_categories"
+        ]
+    }
+}

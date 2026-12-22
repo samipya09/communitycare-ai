@@ -1,0 +1,484 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Discover public healthcare assistance,
+          community services and trusted support resources.">
+
+    <title>CommunityCare AI | Connecting You to Care</title>
+
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="assistant.css">
+
+    <script type="module" src="script.js"></script>
+    <script type="module" src="site.js"></script>
+
+</head>
+
+<body>
+
+    <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+
+        <a href="#home" class="logo">
+            CommunityCare <span>AI</span>
+        </a>
+
+        <div class="nav-links" id="main-navigation">
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#about">About</a>
+        </div>
+
+        <div class="nav-actions">
+
+            <a href="#assistant" class="button primary">
+                Ask AI
+            </a>
+
+            <button
+                class="mobile-menu-toggle"
+                id="mobile-menu-toggle"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="main-navigation">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+        </div>
+
+    </nav>
+</header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-grid">
+
+                <div class="hero-content">
+                    <span class="eyebrow">
+                        HEALTHCARE ACCESS FOR EVERYONE
+                    </span>
+
+                    <h1>
+                        Connecting communities
+                        <span>to better care.</span>
+                    </h1>
+
+                    <p>
+                        Discover trusted public healthcare programs,
+                        affordable care resources and community
+                        assistance in one accessible place.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#services" class="button primary">
+                            Explore Services
+                        </a>
+
+                        <a href="#assistant" class="button secondary">
+                            Ask Our Assistant
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-card">
+                    <span class="card-label">
+                        YOUR COMMUNITY RESOURCE HUB
+                    </span>
+
+                    <h2>Support starts here.</h2>
+
+                    <div class="support-item">
+                        <span class="support-number">01</span>
+                        <div>
+                            <h3>Affordable Healthcare</h3>
+                            <p>Discover community care resources.</p>
+                        </div>
+                    </div>
+
+                    <div class="support-item">
+                        <span class="support-number">02</span>
+                        <div>
+                            <h3>Mental Health Support</h3>
+                            <p>Explore trusted support services.</p>
+                        </div>
+                    </div>
+
+                    <div class="support-item">
+                        <span class="support-number">03</span>
+                        <div>
+                            <h3>Community Assistance</h3>
+                            <p>Find programs for everyday needs.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Statistics -->
+        <section class="statistics">
+            <div class="container stats-grid">
+                <div>
+                    <strong id="total-services">—</strong>
+                    <span>Public Resources</span>
+                </div>
+
+                <div>
+                    <strong id="total-categories">—</strong>
+                    <span>Service Categories</span>
+                </div>
+
+                <div>
+                    <strong>Free</strong>
+                    <span>Directory Access</span>
+                </div>
+
+                <div>
+                    <strong>Public</strong>
+                    <span>Information Sources</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service Directory -->
+        <section id="services" class="section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">RESOURCE DIRECTORY</span>
+                    <h2>Find the support you need</h2>
+                    <p>
+                        Explore publicly available healthcare
+                        and community assistance resources.
+                    </p>
+                </div>
+
+                <div class="filter-panel">
+
+                    <div class="filter-field">
+                        <label for="service-search">
+                            Search services
+                        </label>
+
+                        <input
+                            type="search"
+                            id="service-search"
+                            placeholder="Try insurance, food or counseling">
+                    </div>
+
+                    <div class="filter-field">
+                        <label for="category-filter">
+                            Category
+                        </label>
+
+                        <select id="category-filter">
+                            <option value="all">
+                                All Categories
+                            </option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <p id="service-count"
+                   class="service-count"
+                   role="status">
+                    Loading services...
+                </p>
+
+                <div id="service-grid"
+                     class="service-grid">
+                </div>
+
+                <p id="no-services" hidden>
+                    No matching services found.
+                    Try a different keyword or category.
+                </p>
+
+            </div>
+        </section>
+
+
+<!-- AI Assistant -->
+<section id="assistant"
+         class="section assistant"
+         aria-labelledby="assistant-heading">
+
+    <div class="container">
+
+        <div class="assistant-intro">
+
+            <span class="eyebrow">
+                YOUR CONNECTED COMMUNITY ASSISTANT
+            </span>
+
+            <h2 id="assistant-heading">
+                Find support. Explore your options.
+            </h2>
+
+            <p>
+                Discover affordable healthcare, health coverage,
+                mental health resources and community assistance
+                through specialized AI agents.
+            </p>
+
+            <div class="assistant-badges">
+                <span>3 specialized agents</span>
+                <span>8 public resources</span>
+                <span>Evidence-based guidance</span>
+            </div>
+
+        </div>
+
+        <!-- Suggested Questions -->
+        <div class="assistant-starters">
+
+            <h3>Not sure where to start?</h3>
+
+            <p>Try one of these questions in the assistant below.</p>
+
+            <div class="suggested-questions">
+
+                <button type="button"
+                        class="question-card"
+                        data-question="Where can I find healthcare without insurance?">
+
+                    <span class="question-category">
+                        Affordable Healthcare
+                    </span>
+
+                    <strong>
+                        Where can I find healthcare without insurance?
+                    </strong>
+
+                    <span class="question-description">
+                        Discover community healthcare options.
+                    </span>
+
+                </button>
+
+                <button type="button"
+                        class="question-card"
+                        data-question="Where can I find mental health support?">
+
+                    <span class="question-category">
+                        Mental Health
+                    </span>
+
+                    <strong>
+                        Where can I find mental health support?
+                    </strong>
+
+                    <span class="question-description">
+                        Explore public mental health resources.
+                    </span>
+
+                </button>
+
+                <button type="button"
+                        class="question-card"
+                        data-question="What food assistance programs are available?">
+
+                    <span class="question-category">
+                        Nutrition Assistance
+                    </span>
+
+                    <strong>
+                        What food assistance programs are available?
+                    </strong>
+
+                    <span class="question-description">
+                        Discover programs supporting everyday needs.
+                    </span>
+
+                </button>
+
+                <button type="button"
+                        class="question-card"
+                        data-question="What is the HRSA Sliding Fee Discount Program?">
+
+                    <span class="question-category">
+                        Access Guidance
+                    </span>
+
+                    <strong>
+                        What is the HRSA Sliding Fee Discount Program?
+                    </strong>
+
+                    <span class="question-description">
+                        Understand verified healthcare access policies.
+                    </span>
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Responsible AI Notice -->
+        <div class="responsible-ai">
+
+            <h3>Designed for responsible exploration</h3>
+
+            <p>
+                Public resource guidance only. Avoid sharing
+                sensitive personal, medical or financial information.
+            </p>
+
+            <details>
+
+                <summary>
+                    Privacy, safety and eligibility information
+                </summary>
+
+                <p>
+                    Your messages and relevant public website data
+                    are sent to the AI provider selected in your
+                    model settings.
+                </p>
+
+                <p>
+                    CommunityCare AI does not determine eligibility,
+                    guarantee costs, provide medical diagnoses,
+                    submit applications or book appointments.
+                </p>
+
+                <p>
+                    Confirm current costs, eligibility and availability
+                    directly with the relevant organization.
+                    For a medical emergency, contact local emergency
+                    services immediately.
+                </p>
+
+            </details>
+
+        </div>
+
+        <!-- Assistant Workspace -->
+        <div class="assistant-workspace">
+
+            <p id="assistant-status" role="status">
+                Connecting the assistant...
+                If the assistant cannot load, you can still
+                explore the community service directory directly.
+            </p>
+
+            <div id="agent-app">
+
+                <div data-ns-slot="header"></div>
+
+                <div class="assistant-panels">
+
+                    <div data-ns-slot="chat"></div>
+
+                    <div data-ns-slot="agents"></div>
+
+                </div>
+
+                <div data-ns-slot="settings"></div>
+
+            </div>
+
+        </div>
+
+        <p class="assistant-footer-note">
+            AI-generated responses may contain errors.
+            Always verify important information with the original source.
+        </p>
+
+    </div>
+
+</section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container about-grid">
+
+                <div>
+                    <span class="eyebrow">OUR PURPOSE</span>
+
+                    <h2>Making public resources easier to discover.</h2>
+
+                    <p>
+                        CommunityCare AI is an independent educational
+                        and resource navigation project designed to
+                        simplify access to publicly available healthcare
+                        and community support information.
+                    </p>
+
+                    <p>
+                        The project is being developed to demonstrate
+                        interoperable AI agents using open web technologies.
+                    </p>
+                </div>
+
+                <div class="information-card">
+                    <h3>Our commitments</h3>
+
+                    <ul>
+                        <li>Publicly available information</li>
+                        <li>Privacy-conscious design</li>
+                        <li>Transparent resource navigation</li>
+                        <li>Responsible AI integration</li>
+                        <li>Accessible community support information</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Disclaimer -->
+        <section class="disclaimer-section">
+            <div class="container">
+                <h3>Important information</h3>
+
+                <p>
+                    CommunityCare AI is not a healthcare provider,
+                    government agency or emergency service.
+                    Information is provided for general educational
+                    and resource navigation purposes.
+                    Eligibility, costs and service availability must
+                    be confirmed with the relevant organization.
+                    For a medical emergency, contact local emergency
+                    services immediately.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div>
+                <a href="#home" class="logo">
+                    CommunityCare <span>AI</span>
+                </a>
+
+                <p>Connecting communities to care.</p>
+            </div>
+
+            <p>
+                &copy; 2026 CommunityCare AI.
+                Independent open web project.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
