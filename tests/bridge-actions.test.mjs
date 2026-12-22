@@ -18,7 +18,7 @@ const EXPECTED_ACTIONS = [
     "get_service_categories"
 ];
 
-const AUTHORIZED_ORIGIN = "http://localhost:8081";
+const AUTHORIZED_ORIGIN = "https://healthconnect-agentic.netlify.app";
 
 // Collect registered actions for inspection.
 function collectActions(register) {

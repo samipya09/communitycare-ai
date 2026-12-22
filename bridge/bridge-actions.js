@@ -7,7 +7,7 @@ import {
  * Public read-only actions shared with HealthConnect AI.
  */
 const ALLOWED_CALLERS = [
-    "http://localhost:8081"
+    "https://healthconnect-agentic.netlify.app"
 ];
 
 const SHARED_ACTIONS = new Set([

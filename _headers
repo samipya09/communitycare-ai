@@ -1,0 +1,23 @@
+/agent-manifest.json
+  Access-Control-Allow-Origin: *
+
+/communitycare.network.json
+  Access-Control-Allow-Origin: *
+
+/links.json
+  Access-Control-Allow-Origin: *
+
+/agent-mcp.json
+  Access-Control-Allow-Origin: *
+
+/.well-known/*
+  Access-Control-Allow-Origin: *
+
+/bridge/*
+  Access-Control-Allow-Origin: https://healthconnect-agentic.netlify.app
+
+/bridge/action-bridge.html
+  Content-Security-Policy: frame-ancestors 'self' https://healthconnect-agentic.netlify.app
+
+/runtime/*
+  Access-Control-Allow-Origin: https://healthconnect-agentic.netlify.app
