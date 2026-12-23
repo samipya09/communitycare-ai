@@ -7,6 +7,25 @@ CommunityCare AI is an open-source, browser-based multi-agent platform that help
 
 Developed for the **Open Agentic Web Challenge**, CommunityCare AI demonstrates how independent websites can publish interoperable agent networks, expose grounded public information, and collaborate through consent-based cross-site communication.
 
+## Live Demonstration
+
+| Website | Live Application | Source Code |
+|---|---|---|
+| CommunityCare AI | [Launch Website](https://communitycare-agentic.netlify.app/) | [GitHub](https://github.com/samipya09/communitycare-ai) |
+| HealthConnect AI | [Launch Website](https://healthconnect-agentic.netlify.app/) | [GitHub](https://github.com/samipya09/healthconnect-ai) |
+
+Both websites are independently deployed over HTTPS using Netlify.
+
+### Quick Start for Reviewers
+
+1. Open CommunityCare AI to explore the public community resource directory.
+2. Configure a supported inference provider and your own API key to use the AI assistant.
+3. Ask "Where can someone without health insurance find affordable healthcare?"
+4. To demonstrate cross-site interoperability, open HealthConnect AI and ask the same question.
+5. Approve the partner consent request and observe CommunityCare agents executing within the caller's browser runtime.
+
+The public service directory remains accessible without an API key.
+
 ## Key Features
 
 - Browser-based multi-agent AI assistant
@@ -151,6 +170,24 @@ The collaboration demonstrates:
 
 CommunityCare AI does not currently initiate outgoing partner calls.
 
+### Production Interoperability
+
+| Component | Production Configuration |
+|---|---|
+| CommunityCare origin | `https://communitycare-agentic.netlify.app` |
+| Authorized caller | `https://healthconnect-agentic.netlify.app` |
+| Published network | `https://communitycare-agentic.netlify.app/communitycare` |
+| Shared website actions | Four read-only actions |
+| Execution environment | Caller's browser runtime |
+| Inference configuration | Caller's selected provider and credentials |
+| Authorization | Explicit visitor consent and approved caller origin |
+
+CommunityCare exposes public resource discovery actions through an origin-restricted action bridge.
+
+The partner network executes within HealthConnect's browser runtime using the caller's inference configuration. CommunityCare does not require a separate inference credential for partner execution.
+
+Production collaboration is currently one-way, from HealthConnect AI to CommunityCare AI.
+
 ## Privacy and Safety
 
 CommunityCare AI is designed around limited, public-data access.
@@ -242,11 +279,21 @@ Open:
 
 http://127.0.0.1:8082/
 
-The local HealthConnect AI caller origin is:
 
-http://localhost:8081
+### Local and Production Configuration
 
-The separate hostnames and ports support local cross-origin interoperability testing.
+The project and upstream reference repository are assumed to be located in sibling directories.
+
+The current action bridge authorizes the production HealthConnect AI origin:
+
+https://healthconnect-agentic.netlify.app
+
+Local directory browsing and independent agent execution remain available.
+
+For fully local cross-site testing, developers must update the authorized bridge caller origin, CORS configuration, and HealthConnect partner network configuration.
+
+Production origin restrictions should remain unchanged in the publicly deployed repositories.
+
 
 ### Configure AI Inference
 
@@ -294,6 +341,27 @@ Test coverage includes:
 
 Live AI behavior is evaluated separately because model-generated responses are not deterministic.
 
+### Validation Results
+
+| Validation Area | Result |
+|---|---|
+| Website action tests | 20/20 passed |
+| Action bridge tests | 12/12 passed |
+| Total CommunityCare automated tests | 32/32 passed |
+| Combined two-site automated tests | 58/58 passed |
+| Network artifact validation | Passed |
+| Production partner discovery | Passed |
+| Approved caller origin enforcement | Passed |
+| Production cross-site execution | Passed |
+| Privacy-preserving partner requests | Passed in observed tests |
+
+Production browser testing confirmed that CommunityCare agents can execute within HealthConnect's browser runtime and retrieve structured public service information through authorized read-only actions.
+
+Consent rejection prevented the requested partner execution.
+
+These results represent observed test behavior rather than a formal security or privacy certification.
+
+
 ## Example Questions
 
 - What community services are available?
@@ -311,7 +379,12 @@ Live AI behavior is evaluated separately because model-generated responses are n
 - AI responses may contain errors or omit relevant information.
 - Inference availability depends on the configured provider.
 - The static deployment does not expose a public MCP server.
-- Production interoperability requires HTTPS hosting, appropriate CORS headers, and updated approved origins.
+- Live AI inference requires a supported provider credential.
+- Transient inference-provider errors and variable response latency may occur.
+- AI responses may occasionally omit policy citations or relevant limitations.
+- Prompt-based privacy safeguards do not guarantee deterministic protection of sensitive information.
+- Local execution traces may retain submitted messages.
+- Cross-site collaboration is currently one-way, from HealthConnect AI to CommunityCare AI.
 
 ## Medical Disclaimer
 
